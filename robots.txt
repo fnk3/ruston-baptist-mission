@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /identity.html
+
+Sitemap: https://rustonbaptistmission.com/sitemap.xml
